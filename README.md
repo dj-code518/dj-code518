@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dj-code518/dj-code518/main/banner.png" alt="Banner" />
-</p>
+
 
 <h1 align="center">Hi 👋, I'm Dibyajyoti Nayak</h1>
 <h3 align="center">A Passionate Backend & Full-Stack Developer from India</h3>
